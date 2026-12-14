@@ -6,7 +6,7 @@ Nature, May 2021, Google Deepmind
 
 ![\<img alt="" width="2350" height="794" data-attachment-key="ZI8B7PFI" src="attachments/ZI8B7PFI.png" ztype="zimage"> | 2350](attachments/ZI8B7PFI.png)
 
-Feature: Input sequence(1, r, c), MSA(s-1, r, c) -- sequence features\
+Feature: Input sequence(1, r, c), MSA(s-1, r, c) -- sequence features
               Pairing(r, r, c), Templates(r, r, c) -- pair features (Focus on correlation between residues)
 
 ## Encoder
